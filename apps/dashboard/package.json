@@ -87,7 +87,7 @@
     "next-mdx-remote": "^4.4.1",
     "next-themes": "^0.3.0",
     "nuqs": "^1.17.6",
-    "postcss": "8.4.38",
+    "postcss": "8.5.10",
     "postcss-focus-visible": "^9.0.1",
     "posthog-js": "^1.130.1",
     "posthog-node": "^4.2.0",
